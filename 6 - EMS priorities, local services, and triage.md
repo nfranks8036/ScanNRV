@@ -7,16 +7,18 @@
 ## EMS priorities, local services, and triage
 
 ### __Priorities__
-When an EMS call is dispatched, NRV often includes a priority level in the dispatch message. This priority level was chosen by an emergency medical dispatch (EMD) software after the dispatcher asks specific question. This software also includes a "Chief Complaint", which is the 1 of 36 reasons for dispatch you may hear ("Bleeding / Lacerations", "Falls", "Overdose / Ingestion", etc.).
+When an EMS call is dispatched, NRV often includes a priority level in the dispatch message. This priority level was chosen by an emergency medical dispatch (EMD) software after the dispatcher asks specific question. This software also includes a "Chief Complaint", which is the 1 of 36 reasons for dispatch you may hear ("Bleeding / Lacerations", "Falls", "Overdose / Ingestion", etc.). Remember, NRV is only as good as the untrained person on the other end of the phone, so information may be inaccurate until units are on-scene.
 
-**Omega Response:** BLS truck, no lights or sirens; the lowest priority in this system <br>
-**Alpha Response:** BLS truck, no lights or sirens; determined to be non-life threatening <br>
-**Bravo Response:** BLS truck, lights and sirens; determined that a BLS truck can handle the call <br>
-**Charlie Response:** ALS truck, lights and sirens; possibly life threatening condition <br>
-**Delta Response:** ALS truck w/ supervisor, lights and sirens; life threatening condition <br>
-**Echo Response:** ALS truck w/ supervisor, lights and sirens; full cardiac arrest or imminent death <br>
+| Determinant | Severity | Broad Resources Required | Examples |
+| -------- | -------- | -------- | -------- |
+| Omega | Lowest / Non-Emergency | Typically for calls where an ambulance may not be required. | Vital checks |
+| Alpha | Low Acuity / Non-Life-Threatening | Typically requires a Basic Life Support ("Rescue") unit responding without lights or sirens. | Minor cuts, falls without injury, colds with no life-threatening symptoms, etc. |
+| Bravo | Moderate / Unknown Severity | Typically requires a Basic Life Support ("Rescue") unit responding WITH lights and sirens. | Controlled serious bleeding, unknown medical problems, falls with minor injury, medical alarms, etc. |
+| Charlie | Serious / Potentially Life-Threatening | Typically requires an Advanced Life Support ("Medic") unit due to need for advanced assessments or interventions. | Alert chest pain with cardiac history, semi-conscious or conscious advanced medical problems, diabetic problems (not alert), etc. |
+| Delta | Critical / Life-Threatening | Typically requires an Advanced Life Support ("Medic") unit potentially with a supervisor ("Sup") unit. | Difficulty breathing and not alert, elevated heart rate, choking, stroke symptoms, multiple seizures, etc. |
+| Echo | Immediate Life Threat | Maximum dispatch triggered before dispatch finishes EMD, sending the closest available police or rescue units. | Witnessed cardiac arrest, not breathing, choking with complete airway obstruction, etc. |
 
-The response determination varies *a lot* per agency, so these response guidelines provide a general idea of acuity but may not represent the actual response received. Read more about the Medical Priority Dispatch System [by clicking here](<https://www.angelfire.com/nc/neurosurgery/Priority.pdf>).
+The resources sent can vary *a lot*, so these response guidelines provide a general idea of acuity but may not represent the actual response received. Resources allocated to a call - at least in the NRV - change based on availability, agency, and local protocols. 
 
 ### __Local hospitals__
 **Local hospitals you may hear on the radio include:**
