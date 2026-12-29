@@ -22,21 +22,21 @@ The response determination varies *a lot* per agency, so these response guidelin
 **Local hospitals you may hear on the radio include:**
 - Owned by: HCA Healthcare Virginia *(for-profit structured institution)*
     - **LGHM:** LewisGale Hospital Montgomery
-        - Capabilities: Level III trauma center
-    - Transport time: Blacksburg: ~10m; Christiansburg: ~12m
-  - **LGHM Christiansburg Free-standing ER:** LewisGale Hospital Montgomery Christiansburg
-        - Capabilities: Generalized emergency room
-    - Transport time: Blacksburg: ~23m; Christiansburg: ~3m
-  - **LGH Salem:** LewisGale Hospital Salem
-        - Capabilities: Level II trauma center, stroke center, STEMI/cardiac center, level II NICU center, labor & delievery, psych / mental health services
-    - Transport time: Blacksburg: ~51m; Christiansburg: ~42m
+        - Capabilities: Level III trauma center, acute stroke ready facility, chest pain center
+        - Estimated transport time: Blacksburg: ~10m; Christiansburg: ~12m
+    - **LGHM Christiansburg FSER:** LewisGale Hospital Montgomery Christiansburg (Free-standing)
+        - Capabilities: Generalized stand-alone emergency room
+        - Estimated transport time: Blacksburg: ~23m; Christiansburg: ~3m
+    - **LGH Salem:** LewisGale Hospital Salem
+        - Capabilities: Level II trauma center, primary stroke center, STEMI/cardiac center, level II NICU center, labor & delievery, psych / mental health services
+        - Estimated transport time: Blacksburg: ~51m; Christiansburg: ~42m
 - Owned by: Carilion Clinic *(non-profit integrated healthcare system, heavily invested in research)*
-    - **NRVMC:** Carilion New River Valley Medical Center Radford
-        - Capabilities: Level III trauma center, NICU center, labor & delievery
-    - Transport time: Blacksburg: ~24m; Christiansburg: ~11m
-  - **RMH:** Roanoke Memorial Hospital
-        - Capabilities: Level I trauma center, level I pediatric trauma center, stroke center, STEMI/cardiac center, level IIIB NICU center, labor & delievery, psych / mental health services
-    - Transport time: Blacksburg: ~54m; Christiansburg: ~46m
+    - **NRVMC:** Carilion New River Valley Medical Center (Christiansburg/Radford)
+        - Capabilities: Level III trauma center, level I well-baby nursery center, labor & delivery, psych / mental health services
+        - Estimated transport time: Blacksburg: ~24m; Christiansburg: ~11m
+    - **RMH:** Carilion Roanoke Memorial Hospital
+        - Capabilities: Level I trauma center, level I pediatric trauma center, comprehensive stroke center, STEMI/cardiac center, level IIIB NICU center, labor & delievery, psych / mental health services
+        - Estimated transport time: Blacksburg: ~54m; Christiansburg: ~46m
 
 \* Measuring transport times from Blacksburg at: North Main St / Jackson St NW
 \* Measuring transport times from Christiansburg at: Franklin St / E Main St
