@@ -9,6 +9,8 @@ In the New River Valley, police agencies and Blacksburg Transit use ten-codes fo
 
 __**Police Ten Codes**__ <br>
 `10-0` - Caution <br>
+`10-1` - Unable to Copy (Bad Radio) <br>
+`10-2` - Good Copy / Signal Good <br>
 `10-3` - Clear the Air / Emergency Traffic Only <br>
 `10-4` - Acknowledgement (OK) <br>
 `10-6` - Busy, Unless Emergent <br>
@@ -18,7 +20,7 @@ __**Police Ten Codes**__ <br>
 &nbsp;&nbsp;&nbsp;&nbsp;* These numeric values are difficult to assign meaning to because they're *extremely* agency-dependent (even more than ten codes)! <br>
 &nbsp;&nbsp;&nbsp;&nbsp;* Example: "10-8 16" (means in-service, assist agency) <br>
 `10-9` - Say Again <br>
-`10-10` - Fight <br>
+`10-10` - Fight in Progress <br>
 `10-12` - Standby (Wait) <br>
 `10-16` - Domestic Disturbance <br>
 `10-17` - Reporting Party / Caller / Complainant <br>
@@ -33,6 +35,7 @@ __**Police Ten Codes**__ <br>
 &nbsp;&nbsp;&nbsp;&nbsp;* A person who is licensed and has no warrants may return "Licensed, negative 29" (see: `10-29`) <br>
 `10-28` - Vehicle Registration Info <br>
 `10-29` - Check for Warrants / Wanted Status <br>
+`10-31` - Crime in Progress <br>
 `10-32` - Gun / Individual with Gun <br>
 `10-33` - Emergency / Need Emergency Assistance <br>
 `10-37` - Suspicious Vehicle <br>
@@ -40,14 +43,17 @@ __**Police Ten Codes**__ <br>
 `10-41` - Beginning Duty Shift <br>
 `10-42` - Ending Duty Shift <br>
 `10-43` - Information <br>
+`10-46` - Assist Motorist <br>
 `10-50` - Motor Vehicle Crash <br>
 `10-51` - Tow Truck Needed <br>
 `10-52` - Ambulance Needed <br>
 `10-55` - Intoxicated Driver <br>
-`10-56` - Intoxicated Individual <br>
+`10-56` - Intoxicated Pedestrian <br>
+`10-57` - Hit and Run <br>
 `10-60` - In the Area <br>
 `10-75` - In Contact with... <br>
 `10-76` - Enroute to... <br>
+`10-77` - Estimated Time of Arrival (ETA) <br>
 `10-80` - In Pursuit <br>
 `10-95` - Subject in Custody <br>
 `10-96` - Mentally Ill Subject <br>
@@ -84,7 +90,7 @@ Transit often uses a lot of the same ten codes at police, with some exceptions: 
 
 __**More Ten Codes**__ <br>
 [Visit BT's ten-codes by clicking here](<https://ridebt.org/images/training/other/Bus_10_Codes_2022.pdf>) <br>
-[Visit CopRadar's list of common police ten codes by clicking here](<https://copradar.com/tencodes/>)
+[Visit CopRadar's list of APCO ten codes by clicking here](<https://copradar.com/tencodes/mgeneral.html>)
 
 ------
 [Table of Contents](https://github.com/nfranks8036/ScanNRV/blob/main/README.md)
