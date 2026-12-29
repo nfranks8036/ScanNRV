@@ -15,9 +15,9 @@ Every time a transmission is captured, the system saves the audio as a sound bit
 After these audio bites are added to the queue, the system will then play each snippet back in the order in which it was received, allowing you to hear every transmission without missing anything--even if it occurred at the same time.
 
 ## Radio quality
-The radio receiver is stationed in **Christiansburg, VA** as of August 24, 2026. This means that certain towers that are more distant from this location may have a weaker sound to them and may be harder to understand (such as Blacksburg Fire, Blacksburg Rescue, and Virginia Tech Rescue).
+The radio receiver is stationed in **Blacksburg, VA** as of December 29th, 2026. This means that certain towers that are more distant from this location may have a weaker sound to them and may be harder to understand (such as Montgomery County's South 5, 7, 9, and 11, or Christiansburg Public Works).
 
-The New River Valley uses analogue radio, which is more susceptible to background noise than other forms of radio. Blacksburg Transit, on the other hand, uses a form of digital radio (called "DMR"), which is less susceptible to background noise and interference. If anyone has any questions about the specifics about how this system is set-up, send a direct message to Noah Franks from Firewatch (contact via Discord preferred).
+The New River Valley uses analogue radio, which is more susceptible to background noise than other forms of radio. Blacksburg Transit, on the other hand, uses a form of digital radio (called "DMR"), which is less susceptible to background noise and interference. If anyone has any questions about the specifics about how this system is set-up, send a direct message to Noah F. from Firewatch (contact via Discord preferred).
 
 ------
 [Table of Contents](https://github.com/nfranks8036/ScanNRV/blob/main/README.md)
